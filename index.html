@@ -1,0 +1,574 @@
+<html lang="en">
+
+<head>
+   <!-- <base href="https://api.vesey.vn/templates/"> -->
+  <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  <link href="https://api.vesey.vn/templates/wendola2/bootstrap.min.css" rel="stylesheet">
+  <link href="https://api.vesey.vn/templates/wendola2/style.css" rel="stylesheet">
+  <link href="https://api.vesey.vn/templates/wendola2/magnific-popup.css" rel="stylesheet">
+  <link href="https://api.vesey.vn/templates/wendola1/style.css" rel="stylesheet">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0">
+  <style>
+    .services-section-two .image-box img,
+    .contact-section-two figure img {
+      width: auto !important;
+      height: auto !important;
+    }
+
+    figure:not(.text-center) img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  </style>
+  <style data-font-loader="vesey" data-font-family="sans-serif">
+    @font-face {
+      font-family: 'sans-serif';
+      src: url('https://api.vesey.vn/fonts/UTM_Alter_Gothic.ttf') format('truetype');
+      font-display: swap;
+      font-weight: 400;
+      font-style: normal;
+    }
+  </style>
+
+   <script>
+    window.onload = function () {
+      const params = new URLSearchParams(window.location.search);
+      const customer = params.get("customer");
+      const locationid = params.get("type");
+      const qr = params.get("qr");
+
+
+      const mapelm = document.getElementById("location");
+
+      var customerLabel = document.getElementById("customer");
+      customerLabel.textContent = customer;
+
+      var locationComp = document.getElementById('locationName'); 
+      var locationDetailComp = document.getElementById('locationDetail');
+      var locationDetailAddress = document.getElementById('detailaddress');
+      if(qr === '0'){
+        showQRElm.style.display = "none";
+      }
+
+      if (locationid === '1') {
+        locationComp.textContent = 'Tại gia đình Nhà Trai: ';
+        locationDetailComp.textContent = 'Thôn Đình Cả - Nội Duệ - Tiên Du - Bắc Ninh';
+        locationDetailAddress.textContent = 'Thôn Đình Cả - Nội Duệ - Tiên Du - Bắc Ninh';
+        mapelm.href = 'https://maps.app.goo.gl/ogsr2v1Jj37LqXzs9';
+      }
+      else {
+        locationComp.textContent = 'Tại gia đình Nhà Gái: ';
+        locationDetailComp.textContent = 'Thôn Tòng Hóa - Đoàn Kết - Thanh Miện - Hải Dương';
+        locationDetailAddress.textContent = 'Thôn Tòng Hóa - Đoàn Kết - Thanh Miện - Hải Dương';
+        mapelm.href = 'https://maps.app.goo.gl/QTYAhYWKmg69PJbP6';
+      }
+    };
+  </script>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap&amp;subset=vietnamese"
+    data-font-loader="google" data-font-family="Great Vibes">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;display=swap&amp;subset=vietnamese"
+    data-font-loader="google" data-font-family="cursive">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&amp;display=swap&amp;subset=vietnamese"
+    data-font-loader="google" data-font-family="Dancing Script">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&amp;display=swap&amp;subset=vietnamese"
+    data-font-loader="google" data-font-family="serif">
+</head>
+
+<body>
+  <div id="fui-toast"></div><input type="hidden" id="vs-start-time" value="2026-1-24 11:30:00">
+  <link rel="stylesheet" href="https://api.vesey.vn/templates/css/vesey.css">
+  <link rel="stylesheet" href="https://api.vesey.vn/templates/css/toast.min.css">
+  <div style="box-sizing: border-box;" id="i8l6" class="page-wrapper" data-uuid="65ac636d573e5">
+    <section style="box-sizing: border-box;" class="banner-section-two" data-movable="true" data-hidable="true"
+      id="home" data-uuid="65ac636d573fa">
+      <div style="box-sizing: border-box;" id="i6gh" class="icon-flowers-1 bounce-y" data-uuid="65ac636d573fd"></div>
+      <div style="box-sizing: border-box; visibility: visible; animation-delay: 4s; animation-name: bounce-y;"
+        class="icon-flowers-2 bounce-y wow animated animated" data-wow-delay="4s" data-uuid="65ac636d573ff" id="iuj5">
+      </div>
+      <div style="box-sizing: border-box;" id="i44l" class="auto-container" data-uuid="65ac636d57400">
+        <div style="box-sizing: border-box;" id="ibe3b" class="row" data-uuid="65ac636d57402">
+          <div style="box-sizing: border-box; visibility: visible; animation-name: fadeInUp;"
+            class="content-column col-lg-6 col-md-12 col-sm-12 order-lg-2 wow fadeInUp animated animated"
+            data-uuid="65ac636d57403" id="ii19g">
+            <div style="box-sizing: border-box;" id="iy4cl" class="inner-column" data-uuid="65ac636d57405"><span
+                style="box-sizing: border-box; visibility: visible; animation-delay: 900ms; animation-name: fadeInUp;"
+                class="sub-title wow fadeInUp animated animated" data-wow-delay="900ms" data-editable="true"
+                data-uuid="65ac636d57406" id="idbxr">CHÚNG MÌNH CƯỚI</span>
+              <h2
+                style="box-sizing: border-box; visibility: visible; animation-delay: 1200ms; animation-name: fadeInUp;"
+                class="name wow fadeInUp animated animated" data-wow-delay="1200ms" data-uuid="65ac636d57408"
+                id="i2z7l">Ngọc Huyền<br style="box-sizing: border-box;" id="iqfar" data-uuid="65ac636d5740b"><span
+                  style="box-sizing: border-box;" id="ikn9n" data-uuid="65ac636d5740d">&amp;</span> <br
+                  style="box-sizing: border-box;" id="i3aek" data-uuid="65ac636d5740e">Danh Kiên</h2>
+              <div
+                style="box-sizing: border-box; visibility: visible; animation-delay: 1500ms; animation-name: fadeInUp;"
+                class="date wow fadeInUp animated animated" data-wow-delay="1500ms" data-editable="true"
+                data-uuid="65ac636d57411" id="ivjyc">24 Tháng 1, 2026</div>
+              <div
+                style="box-sizing: border-box; visibility: visible; animation-delay: 1800ms; animation-name: fadeInUp;"
+                class="address wow fadeInUp animated animated" data-wow-delay="1800ms" data-uuid="65ac636d57413"
+                id="ioqzc"><i style="box-sizing: border-box;" id="i2e38" class="icon fa fa-map-marker-alt"
+                  data-uuid="65ac636d57415"></i><span style="box-sizing: border-box;" data-editable="true"
+                  data-uuid="65ac636d57417" id="detailaddress">-------------</span></div>
+              <div style="box-sizing: border-box;" id="iwpgf" class="btn-box" data-uuid="65ac636d57418"><a target="_blank"
+                  style="box-sizing: border-box;" id="location"
+                  class="popup-gmaps vs-popup-gmaps theme-btn btn-style-two mt-4"
+                  href=""
+                  data-uuid="65ac636d5741a"><span style="box-sizing: border-box;" id="i2cqa" class="btn-title"
+                    data-uuid="65ac636d5741b">Xem vị trí</span></a></div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 600ms; animation-name: fadeInLeft;"
+            class="image-column col-lg-3 col-md-6 col-sm-12 wow fadeInLeft animated animated" data-wow-delay="600ms"
+            data-uuid="65ac636d5741d" id="ik1yk">
+            <div style="box-sizing: border-box;" id="i7zvk" class="inner-column" data-uuid="65ac636d5741f">
+              <div style="box-sizing: border-box;" id="iwse9" class="image-box" data-uuid="65ac636d57421">
+                <figure style="box-sizing: border-box;" id="iugsg" class="image" data-uuid="65ac636d57422"><img
+                    style="box-sizing: border-box; width: 100%; height: 100%; object-fit: cover;" data-editable="true"
+                    src="./imgs/head1.jpeg" alt="Image" data-uuid="65ac636d57424"
+                    id="ivn96"></figure>
+              </div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 600ms; animation-name: fadeInRight;"
+            class="image-column style-two col-lg-3 col-md-6 col-sm-12 order-lg-3 wow fadeInRight animated animated"
+            data-wow-delay="600ms" data-uuid="65ac636d57426" id="iub7y">
+            <div style="box-sizing: border-box;" id="inafz" class="inner-column" data-uuid="65ac636d57428">
+              <div style="box-sizing: border-box;" id="ic4fg" class="image-box" data-uuid="65ac636d5742a">
+                <figure style="box-sizing: border-box;" id="igz15" class="image" data-uuid="65ac636d5742c"><img
+                    style="box-sizing: border-box; width: 100%; height: 100%; object-fit: cover;" id="il5jy"
+                    data-editable="true" src="./imgs/head2.jpeg" alt="Image"
+                    data-uuid="65ac636d5742d"></figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box;" id="iytif" class="services-section-two" data-movable="true"
+      data-hidable="true" data-uuid="65ac636d5742f">
+      <div style="box-sizing: border-box;" id="iy63l" class="auto-container" data-uuid="65ac636d57432">
+        <div style="box-sizing: border-box;" id="iopp9" class="row" data-uuid="65ac636d57433">
+          <div style="box-sizing: border-box; visibility: visible; animation-name: fadeInUp;"
+            class="services-block-two col-lg-4 wow fadeInUp animated animated" data-uuid="65ac636d57435" id="iydng">
+            <div style="box-sizing: border-box;" id="i2loy" class="inner-box" data-uuid="65ac636d57437">
+              <div style="box-sizing: border-box;" class="image-box" data-uuid="65ac636d5745b" id="iz9d5">
+                <figure style="box-sizing: border-box;" id="i9gml" class="image" data-uuid="65ac636d5745d"><img
+                    style="box-sizing: border-box; object-fit: cover; width: auto; height: auto;" id="ir2iy"
+                    src="https://api.vesey.vn/templates/wendola2/services2-3.png" alt="Image" data-uuid="65ac636d5745f"></figure>
+              </div>
+              <div style="box-sizing: border-box;" id="i9q6k" class="content-box" data-uuid="65ac636d57462"><span
+                  style="box-sizing: border-box;" class="sub-title" data-editable="true" data-uuid="65ac636d57475"
+                  id="i467w">17:00</span>
+                <h4 style="box-sizing: border-box;" class="title" data-editable="true" data-uuid="65ac636d57478"
+                  id="i9y4t">Tổ chức tiệc</h4>
+                <div style="box-sizing: border-box;" id="ib3j6" class="text" data-uuid="65ac636d5747a"><span
+                    style="box-sizing: border-box;" data-editable="true" data-uuid="65ac636d5747d" id="iefcm"><b
+                      style="box-sizing: border-box;" id="iwme5">Ngày 23 tháng 1 năm 2026</b><br
+                      style="box-sizing: border-box;" id="i166m">Tại tư gia gia đình&nbsp;<br
+                      style="box-sizing: border-box;" id="idue7"></span></div>
+              </div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 300ms; animation-name: fadeInUp;"
+            class="services-block-two col-lg-4 wow fadeInUp animated animated" data-wow-delay="300ms"
+            data-uuid="65ac636d5747f" id="ileej">
+            <div style="box-sizing: border-box;" id="izs6l" class="inner-box" data-uuid="65ac636d57482">
+              <div style="box-sizing: border-box;" id="izrfj" class="image-box" data-uuid="65ac636d57485">
+                <figure style="box-sizing: border-box;" id="if6bx" class="image" data-uuid="65ac636d57487"><img
+                    style="box-sizing: border-box; object-fit: cover; width: auto; height: auto;" id="ioaly"
+                    src="https://api.vesey.vn/templates/wendola2/services2-1.png" alt="Image" data-uuid="65ac636d57489"></figure>
+              </div>
+              <div style="box-sizing: border-box;" id="ilgr9" class="content-box" data-uuid="65ac636d5748c"><span
+                  style="box-sizing: border-box;" class="sub-title" data-editable="true" data-uuid="65ac636d5748e"
+                  id="i8hnv">11:30</span>
+                <h4 style="box-sizing: border-box;" class="title" data-editable="true" data-uuid="65ac636d57491"
+                  id="iv8um">Lễ Vu Quy</h4>
+                <div style="box-sizing: border-box;" class="text" data-uuid="65ac636d57493" id="ifn8m"><span
+                    style="box-sizing: border-box;" data-editable="true" data-uuid="65ac636d57496" id="ix28i">Ngày 24
+                    tháng 1 năm 2026<br style="box-sizing: border-box;" id="ivdcq">Tổ chức lễ Vu Quy tại nhà gái<br
+                      style="box-sizing: border-box;" id="i2ju1"></span></div>
+              </div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 600ms; animation-name: fadeInUp;"
+            class="services-block-two col-lg-4 wow fadeInUp animated animated" data-wow-delay="600ms"
+            data-uuid="65ac636d57499" id="irovk">
+            <div style="box-sizing: border-box;" id="ij87t" class="inner-box" data-uuid="65ac636d5749b">
+              <div style="box-sizing: border-box;" id="ixh4m" class="image-box" data-uuid="65ac636d5749e">
+                <figure style="box-sizing: border-box;" id="icc1s" class="image" data-uuid="65ac636d574a0"><img
+                    style="box-sizing: border-box; object-fit: cover; width: auto; height: auto;" id="ii10d"
+                    src="https://api.vesey.vn/templates/wendola2/services2-2.png" alt="Image" data-uuid="65ac636d574a3"></figure>
+              </div>
+              <div style="box-sizing: border-box;" class="content-box" data-uuid="65ac636d574a6" id="i4i5h"><span
+                  style="box-sizing: border-box;" class="sub-title" data-editable="true" data-uuid="65ac636d574a8"
+                  id="i1mdd">14:00</span>
+                <h4 style="box-sizing: border-box;" class="title" data-editable="true" data-uuid="65ac636d574ab"
+                  id="igj9a">Lễ Cưới</h4>
+                <div style="box-sizing: border-box;" class="text" data-uuid="65ac636d574ae" id="i731p"><span
+                    style="box-sizing: border-box;" data-editable="true" data-uuid="65ac636d574b0" id="iu6a8">Ngày 24
+                    tháng 1 năm 2026<br style="box-sizing: border-box;" id="i69nj">Nhà trai tổ chức lễ
+                    cưới<br style="box-sizing: border-box;" id="imh4l"></span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box;" class="wpo-event-section section-padding" id="invitation"
+      data-movable="true" data-hidable="true" data-uuid="65ac636d574b3">
+      <div style="box-sizing: border-box;" class="container-fluid" data-uuid="65ac636d574b6" id="ipmdt">
+        <div style="box-sizing: border-box;" class="row" data-uuid="65ac636d574b9" id="ilzu9">
+          <div style="box-sizing: border-box; padding: 0 20px;"
+            class="col-sm-12 col-lg-6 text-center d-flex flex-column align-items-center" data-uuid="65ac636d574bc"
+            id="i7pyp">
+            <div style="box-sizing: border-box; max-width: 500px; max-height: 500px;" id="i9c0u"
+              data-uuid="65ac636d574be"><img
+                style="box-sizing: border-box; width: 100%; height: 100%; object-fit: contain;"
+                src="https://api.vesey.vn/templates/wendola2/save-the-date.png" data-editable="true" id="ir2n7" data-uuid="65ac636d574c1"></div>
+            <h3 style="box-sizing: border-box;" class="mt-5 h3" data-editable="true" data-uuid="65ac636d574c5"
+              id="irylk">Ngọc Huyền - Danh Kiên</h3>
+          </div>
+          <div style="box-sizing: border-box;" class="col-lg-6 col-sm-12 card-description" data-uuid="65ac636d574c8"
+            id="ich6x">
+            <div style="box-sizing: border-box;" class="row text-center" data-uuid="65ac636d574cb" id="i6s37">
+              <div style="box-sizing: border-box;" class="col-lg-4 col-4" data-uuid="65ac636d574ce" id="i3rjz">
+                <h4 style="box-sizing: border-box;" class="text-uppercase font-questrial" data-editable="true"
+                  data-uuid="65ac636d574d1" id="ikipa">
+                  Nhà Trai
+                </h4>
+                <h5 style="box-sizing: border-box;" class="font-questrial mt-4" data-editable="true"
+                  data-uuid="65ac636d574d4" id="irn8jk">Ông: Chu Danh An</h5>
+                <h5 style="box-sizing: border-box;" class="font-questrial" data-editable="true"
+                  data-uuid="65ac636d574d7" id="ir97wu">Bà: Nguyễn Thị Thúy</h5>
+              </div>
+              <div style="box-sizing: border-box;" class="col-lg-4 col-4" data-uuid="65ac636d574db" id="iesoo4"><img
+                  style="box-sizing: border-box; width: 250px; height: 100px; object-fit: contain;"
+                  src="https://api.vesey.vn/templates/wendola1/flower.png" id="io6n2" data-editable="true" width="250" height="100"
+                  data-uuid="65ac636d574de"></div>
+              <div style="box-sizing: border-box;" class="col-lg-4 col-4" data-uuid="65ac636d574e1" id="isl1pb">
+                <h4 style="box-sizing: border-box;" class="text-uppercase font-questrial" data-editable="true"
+                  data-uuid="65ac636d574e5" id="ireniw">
+                  Nhà Gái
+                </h4>
+                <h5 style="box-sizing: border-box;" class="font-questrial mt-4" data-editable="true"
+                  data-uuid="65ac636d574e8" id="iqdd5s">Ông: Vũ Văn Bạo</h5>
+                <h5 style="box-sizing: border-box;" class="font-questrial" data-editable="true"
+                  data-uuid="65ac636d574eb" id="ineeuc">Bà: Vũ Thị Hòa</h5>
+              </div>
+            </div>
+            <div style="box-sizing: border-box;" class="row text-center mt-4" data-uuid="65ac636d574ef" id="i6l41e">
+              <h3 style="box-sizing: border-box;" class="font-questrial fw-bold" data-editable="true"
+                data-uuid="65ac636d574f2" id="istvt8">
+                TRÂN TRỌNG KÍNH MỜI
+              </h3>
+              <div style="box-sizing: border-box;" id="i1014j" data-uuid="65ac636d574f5">
+                <h4 style="box-sizing: border-box; font-weight: 600; display: inline;"
+                  class="font-questrial vs-attendance-name-text" id="customer" data-editable="true"
+                  data-uuid="65ac636d574f9">
+                  Bạn cùng gia đình
+                </h4>
+              </div>
+              <h5 style="box-sizing: border-box;" class="font-questrial mt-1 fst-italic" data-editable="true"
+                data-uuid="65ac636d57500" id="iz3bgq">
+                (Tới dự Lễ Thành Hôn của hai con chúng tôi)
+              </h5>
+            </div>
+            <div style="box-sizing: border-box;" class="row mt-5 d-flex align-items-center" data-uuid="65ac636d57503"
+              id="iamqgk">
+              <div style="box-sizing: border-box;" class="col-lg-5 text-center" data-uuid="65ac636d57507" id="i8vfaq">
+                <h2 style="box-sizing: border-box;" class="invitator-name" data-editable="true"
+                  data-uuid="65ac636d5750b" id="i93bvu">Danh Kiên</h2>
+              </div>
+              <div style="box-sizing: border-box;" class="col-lg-2 text-center" data-uuid="65ac636d5750e" id="ic74zw">
+                <img style="box-sizing: border-box; width: 50px; height: 50px;" src="https://api.vesey.vn/templates/wendola1/heart.png"
+                  data-editable="true" id="ionwh6" width="50" height="50" data-uuid="65ac636d57512"></div>
+              <div style="box-sizing: border-box;" class="col-lg-5 text-center bride-name" data-uuid="65ac636d57516"
+                id="ikvjf1">
+                <h2 style="box-sizing: border-box;" class="invitator-name" data-editable="true"
+                  data-uuid="65ac636d57522" id="ipa6pg">Ngọc Huyền</h2>
+              </div>
+            </div>
+            <div style="box-sizing: border-box;" class="text-center mt-5" data-uuid="65ac636d57527" id="ixz1un"><span
+                style="box-sizing: border-box;" class="font-questrial" data-editable="true" data-uuid="65ac636d5752b"
+                id="ibxeol">Tổ chức vào lúc 11 giờ 30</span>
+              <h4 style="box-sizing: border-box;" class="fw-bold font-questrial mt-4" data-editable="true"
+                data-uuid="65ac636d5752f" id="i1vchz">Thứ bảy, ngày 24 tháng 1 năm 2026</h4>
+              <h5 style="box-sizing: border-box;" class="font-questrial mt-3 fst-italic" data-editable="true"
+                data-uuid="65ac636d57533" id="i0hc5p"><br style="box-sizing: border-box;" id="ijur0a"></h5>
+              <h5 style="box-sizing: border-box;" class="mt-4 font-questrial" data-editable="true"
+                data-uuid="65ac636d57537" id="locationName">
+                Tại gia đình ..........:
+              </h5>
+              <h5 style="box-sizing: border-box;" class="fw-bold font-questrial mt-3" data-editable="true"
+                data-uuid="65ac636d5753b" id="locationDetail">
+                .................................................   ....
+              </h5>
+              <h5 style="box-sizing: border-box;" class="font-dancing mt-3" data-editable="true"
+                data-uuid="65ac636d5753f" id="i28b59">
+                Sự hiện diện của Quý khách là niềm vinh hạnh của gia đình
+                chúng tôi!
+              </h5>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box;" class="couple-section-two pt-0" data-movable="true" data-hidable="true"
+      id="event" data-uuid="65ac636d57543">
+      <div style="box-sizing: border-box; visibility: visible; animation-delay: 3s; animation-name: bounce-y;"
+        class="icon-leave-4 bounce-y wow animated animated" data-wow-delay="3s" data-uuid="65ac636d57547" id="in803w">
+      </div>
+      <div style="box-sizing: border-box;" id="irchm2" class="auto-container" data-uuid="65ac636d5754b">
+        <div style="box-sizing: border-box;" id="isdnjg" class="row" data-uuid="65ac636d5754f">
+          <div style="box-sizing: border-box; visibility: visible; animation-name: fadeInUp;"
+            class="couple-image-block col-lg-4 col-md-12 order-lg-2 wow fadeInUp animated animated"
+            data-uuid="65ac636d57553" id="ixrzxv">
+            <div style="box-sizing: border-box;" id="i0auxf" class="inner-box" data-uuid="65ac636d57557">
+              <div style="box-sizing: border-box;" id="icv501" class="image-box" data-uuid="65ac636d5755b">
+                <figure style="box-sizing: border-box;" id="iqsr6h" class="image overlay-anim"
+                  data-uuid="65ac636d5755f"><img
+                    style="box-sizing: border-box; width: 100%; height: 100%; aspect-ratio: 329/465; object-fit: cover;"
+                    src="./imgs/Couple2.jpeg" data-editable="true" alt="Image"
+                    data-uuid="65ac636d57564" id="ir2vot"></figure>
+                <div style="box-sizing: border-box;" id="ibsfmp" class="icon-flower-3 bounce-y"
+                  data-uuid="65ac636d57568"></div>
+                <div style="box-sizing: border-box; visibility: visible; animation-delay: 3s; animation-name: bounce-y;"
+                  class="icon-flower-4 bounce-y wow animated animated" data-wow-delay="3s" data-uuid="65ac636d5756d"
+                  id="il8plh"></div>
+              </div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 200ms; animation-name: fadeInLeft;"
+            class="couple-block-two style-two col-lg-4 col-md-6 wow fadeInLeft animated animated" data-wow-delay="200ms"
+            data-uuid="65ac636d57571" id="itthzn">
+            <div style="box-sizing: border-box;" id="i3fbuk" class="inner-box" data-uuid="65ac636d57576">
+              <div style="box-sizing: border-box;" id="iofdag" class="image-box" data-uuid="65ac636d5757a">
+                <figure style="box-sizing: border-box;" id="iq8aik" class="image" data-uuid="65ac636d5757e"><img
+                    style="box-sizing: border-box; width: 100%; height: 100%; aspect-ratio: 1/1; max-width: 172px; max-height: 172px; object-fit: cover;"
+                    src="./imgs/CD.jpeg" alt="Image" data-editable="true"
+                    data-uuid="65ac636d57583" id="iqzsaw"></figure>
+              </div>
+              <div style="box-sizing: border-box;" id="i98yxu" class="content-box" data-uuid="65ac636d57587"><span
+                  style="box-sizing: border-box;" id="isaq2g" class="designation" data-editable="true"
+                  data-uuid="65ac636d5758c">Cô dâu</span>
+                <h4 style="box-sizing: border-box;" class="name" data-editable="true" data-uuid="65ac636d57590"
+                  id="iiuc32">Ngọc Huyền</h4>
+              </div>
+            </div>
+          </div>
+          <div style="box-sizing: border-box; visibility: visible; animation-delay: 400ms; animation-name: fadeInRight;"
+            class="couple-block-two col-lg-4 col-md-6 order-lg-3 wow fadeInRight animated animated"
+            data-wow-delay="400ms" data-uuid="65ac636d5759e" id="i6gl31">
+            <div style="box-sizing: border-box;" id="iq8hx3" class="inner-box" data-uuid="65ac636d575a3">
+              <div style="box-sizing: border-box;" id="iw2y8k" class="image-box" data-uuid="65ac636d575a7">
+                <figure style="box-sizing: border-box;" id="iw7ntk" class="image" data-uuid="65ac636d575ac"><img
+                    style="box-sizing: border-box; width: 100%; height: 100%; aspect-ratio: 1/1; max-width: 172px; max-height: 172px; object-fit: cover;"
+                    src="./imgs/CR.jpg" alt="Image" data-editable="true"
+                    data-uuid="65ac636d575b0" id="i64ao1"></figure>
+              </div>
+              <div style="box-sizing: border-box;" id="inqiss" class="content-box" data-uuid="65ac636d575b5"><span
+                  style="box-sizing: border-box;" id="i2wnui" class="designation" data-editable="true"
+                  data-uuid="65ac636d575ba">Chú rể</span>
+                <h4 style="box-sizing: border-box;" class="name" data-editable="true" data-uuid="65ac636d575be"
+                  id="irh56a">Danh Kiên</h4>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box;" id="ik5fdj" class="countdown-section-two pt-0" data-movable="true"
+      data-hidable="true" data-uuid="65ac636d575cc">
+      <div style="box-sizing: border-box;" id="icgocu" class="bg bg-pattern-4" data-uuid="65ac636d575d1"></div>
+      <div style="box-sizing: border-box;" id="i0dy6w" class="anim-icons" data-uuid="65ac636d575d6">
+        <div style="box-sizing: border-box;" id="i9wjbx" class="icon-flower-3" data-uuid="65ac636d575db"></div>
+        <div style="box-sizing: border-box;" id="iwl9dn" class="icon-flower-4" data-uuid="65ac636d575e0"></div>
+      </div>
+      <div style="box-sizing: border-box;" id="icq55j" class="auto-container" data-uuid="65ac636d575e5">
+        <div style="box-sizing: border-box;" id="ik6zvq" class="sec-title text-center style-two"
+          data-uuid="65ac636d575ea"><span style="box-sizing: border-box;" id="i75rcw" class="sub-title"
+            data-editable="true" data-uuid="65ac636d575ee">Cho đến ngày</span>
+          <h2 style="box-sizing: border-box;" id="ipeksh" data-editable="true" data-uuid="65ac636d575f3">Về chung một
+            nhà</h2>
+          <div style="box-sizing: border-box;" id="igyofh" class="text" data-uuid="65ac636d575f8"><span
+              style="box-sizing: border-box;" id="igfyef" data-editable="true" data-uuid="65ac636d575fd">Cùng chúng mình
+              đếm ngược nhé!</span></div>
+        </div>
+        <div style="box-sizing: border-box; visibility: visible; animation-name: fadeInUp;"
+          class="outer-box wow fadeInUp animated animated" data-uuid="65ac636d57602" id="iynoqh">
+          <div style="box-sizing: border-box;" id="icpty4" class="time-counter" data-uuid="65ac636d57608">
+            <div style="box-sizing: border-box;" id="ixj42v" class="time-countdown" data-countdown="1/24/2026"
+              data-uuid="65ac636d5760d">
+              <div style="box-sizing: border-box;" id="ik674j" class="counter-column" data-uuid="65ac636d57612"><span
+                  style="box-sizing: border-box;" id="imaxgh" class="count vs-time-days"
+                  data-uuid="65ac636d57617">13</span><sub style="box-sizing: border-box;" id="id9wue"
+                  data-uuid="65ac636d5761c">Ngày</sub></div>
+              <div style="box-sizing: border-box;" id="i43369" class="counter-column" data-uuid="65ac636d57621"><span
+                  style="box-sizing: border-box;" id="ix4clm" class="count vs-time-hours"
+                  data-uuid="65ac636d57626">2</span><sub style="box-sizing: border-box;" id="irzt34"
+                  data-uuid="65ac636d5762b">Giờ</sub></div>
+              <div style="box-sizing: border-box;" id="i6i9al" class="counter-column" data-uuid="65ac636d57631"><span
+                  style="box-sizing: border-box;" id="isu9ng" class="count vs-time-minutes"
+                  data-uuid="65ac636d57636">26</span><sub style="box-sizing: border-box;" id="ihsdpv"
+                  data-uuid="65ac636d5763b">Phút</sub></div>
+              <div style="box-sizing: border-box;" id="ix52xt" class="counter-column" data-uuid="65ac636d57641"><span
+                  style="box-sizing: border-box;" id="i8ymo5" class="count vs-time-seconds"
+                  data-uuid="65ac636d57646">3</span><sub style="box-sizing: border-box;" id="irr3yh"
+                  data-uuid="65ac636d5764b">Giây</sub></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box;" class="gallery-section" data-uuid="65965ec839401" data-movable="true"
+      data-hidable="true">
+      <div style="box-sizing: border-box;" class="auto-container" data-uuid="65965ec839408">
+        <div style="box-sizing: border-box;" class="outer-box" data-uuid="65965ec83940f">
+          <div style="box-sizing: border-box;" class="bg bg-pattern-2" data-uuid="65965ec839416"></div>
+          <div style="box-sizing: border-box; visibility: visible; animation-name: fadeInUp;" id="ih7mbi"
+            class="sec-title light text-center wow fadeInUp animated animated" data-uuid="65965ec83941c"><span
+              style="box-sizing: border-box;" class="sub-title" data-uuid="65965ec839423"
+              data-editable="true">Hình</span>
+            <h2 style="box-sizing: border-box;" data-uuid="65965ec83942a" data-editable="true">Ảnh kỉ niệm cưới</h2>
+          </div>
+          <div style="box-sizing: border-box;" class="images-box" data-uuid="65965ec839431">
+            <figure style="box-sizing: border-box; visibility: visible; animation-delay: 300ms; animation-name: zoomIn;"
+              id="i04zew" class="image image-1 wow zoomIn animated animated" data-uuid="65965ec839438"
+              data-wow-delay="300ms"><a style="box-sizing: border-box;" class="lightbox-image" data-uuid="65965ec83943f"
+                data-fancybox="gallery" href="./imgs/a1.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 340px;" id="iru4gh"
+                  data-uuid="65965ec839446" data-editable="true" alt="Image" src="./imgs/a1.jpeg"></a></figure>
+            <figure style="box-sizing: border-box; visibility: visible; animation-delay: 600ms; animation-name: zoomIn;"
+              id="iyobl1" class="image image-2 wow zoomIn animated animated" data-uuid="65965ec83944e"
+              data-wow-delay="600ms"><a style="box-sizing: border-box;" class="lightbox-image" data-uuid="65965ec839455"
+                data-fancybox="gallery" href="./imgs/a2.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 330px;" id="ioyuac"
+                  data-uuid="65965ec83945c" data-editable="true" alt="Image" src="./imgs/a2.jpeg"></a></figure>
+            <figure style="box-sizing: border-box; visibility: visible; animation-delay: 900ms; animation-name: zoomIn;"
+              id="idnj8f" class="image image-3 wow zoomIn animated animated" data-uuid="65965ec839463"
+              data-wow-delay="900ms"><a style="box-sizing: border-box;" class="lightbox-image" data-uuid="65965ec83946b"
+                data-fancybox="gallery" href="./imgs/a3.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 320px;" id="is7yo9"
+                  data-uuid="65965ec839472" data-editable="true" alt="Image" src="./imgs/a3.jpeg"></a></figure>
+            <figure
+              style="box-sizing: border-box; visibility: visible; animation-delay: 1200ms; animation-name: zoomIn;"
+              id="i4apn3" class="image image-4 wow zoomIn animated animated" data-uuid="65965ec839479"
+              data-wow-delay="1200ms"><a style="box-sizing: border-box;" class="lightbox-image"
+                data-uuid="65965ec839480" data-fancybox="gallery" href="./imgs/a4.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 270px;" id="i7iu7y"
+                  data-uuid="65965ec839487" data-editable="true" alt="Image" src="./imgs/a4.jpeg"></a></figure>
+            <figure
+              style="box-sizing: border-box; visibility: visible; animation-delay: 1500ms; animation-name: zoomIn;"
+              id="i84wah" class="image image-5 wow zoomIn animated animated" data-uuid="65965ec83948f"
+              data-wow-delay="1500ms"><a style="box-sizing: border-box;" class="lightbox-image"
+                data-uuid="65965ec839496" data-fancybox="gallery" href="./imgs/a5.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 322px;" id="idvst6"
+                  data-uuid="65965ec83949e" data-editable="true" alt="Image" src="./imgs/a5.jpeg"></a></figure>
+            <figure
+              style="box-sizing: border-box; visibility: visible; animation-delay: 1800ms; animation-name: zoomIn;"
+              id="i83uwf" class="image image-6 wow zoomIn animated animated" data-uuid="65965ec8394a5"
+              data-wow-delay="1800ms"><a style="box-sizing: border-box;" class="lightbox-image"
+                data-uuid="65965ec8394ad" data-fancybox="gallery" href="imgs/a7.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 289px;" id="irgtff"
+                  data-uuid="65965ec8394b4" data-editable="true" alt="Image" src="imgs/a7.jpeg"></a></figure>
+            <figure
+              style="box-sizing: border-box; visibility: visible; animation-delay: 2100ms; animation-name: zoomIn;"
+              id="ifn9qx" class="image image-7 wow zoomIn animated animated" data-uuid="65965ec8394bc"
+              data-wow-delay="2100ms"><a style="box-sizing: border-box;" class="lightbox-image"
+                data-uuid="65965ec8394c3" data-fancybox="gallery" href="./imgs/a6.jpeg"><img
+                  style="box-sizing: border-box; width: 100%; height: 100%; max-width: 250px;" id="iysk0a"
+                  data-uuid="65965ec8394cb" data-editable="true" alt="Image" src="./imgs/a6.jpeg"></a></figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section style="box-sizing: border-box; margin-top: 50px; padding-bottom: 200px;"
+      class="gift-section services-section" id="event-2" data-movable="true" data-hidable="true"
+      data-uuid="65ac636d57d58">
+      <div style="box-sizing: border-box;" class="auto-container" data-uuid="65ac636d57d63" id="i8i4bm">
+        <div style="box-sizing: border-box;" id="i2gx6b" class="sec-title text-center" data-uuid="65ac636d57d6e">
+          <div style="box-sizing: border-box;" id="id5hrj" class="icon-divider" data-uuid="65ac636d57d79"></div><span
+            style="box-sizing: border-box;" id="iijb7c" class="sub-title" data-editable="true"
+            data-uuid="65ac636d57d84">Mừng cưới sớm?</span>
+          <h2 style="box-sizing: border-box;" id="ikopaj" data-editable="true" data-uuid="65ac636d57d8f">Đến cô dâu
+            &amp; chú rể</h2><span style="box-sizing: border-box; font-size: 1.25rem;" id="itxqb8" data-editable="true"
+            data-uuid="65ac636d57d9a">Gửi mừng cưới sớm cho dâu và rể bằng mã QR dưới đây bạn yêu
+            nhé</span>
+        </div>
+        <div class="qr">
+          <div style="box-sizing: border-box; margin-bottom: 15px;" class="text-center" data-copyable="true"
+          data-uuid="65ac636d57da5" id="i34894"><span style="box-sizing: border-box; display: block;" class="font-questrial mt-1" data-editable="true"
+            data-uuid="65ac636d57dbb" id="iqjsj8">
+            Gửi lời chúc tới cô dâu !
+          </span><img style="box-sizing: border-box; width: 250px; height: 250px; object-fit: contain;"
+            class="mt-4" src="./imgs/qrCD.png" alt="" id="imyb31" data-editable="true" width="250"
+            height="250" data-uuid="65ac636d57ddc"></div>
+            <div style="box-sizing: border-box; margin-bottom: 15px;" class="text-center" data-copyable="true"
+          data-uuid="65ac636d57da5" id="i34894"><span style="box-sizing: border-box; display: block;" class="font-questrial mt-1" data-editable="true"
+            data-uuid="65ac636d57dbb" id="iqjsj8">
+            Gửi lời chúc tới chú rể !
+          </span><img style="box-sizing: border-box; width: 250px; height: 250px; object-fit: contain;"
+            class="mt-4" src="./imgs/qrCR.jpg" alt="" id="imyb31" data-editable="true" width="250"
+            height="250" data-uuid="65ac636d57ddc"></div>
+        </div>
+      </div>
+    </section>
+  </div>
+  <script src="https://api.vesey.vn/templates/wendola2/jquery.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/jquery-plugin-collection.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/popper.min.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/bootstrap.min.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/jquery.countdown.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/swiper.min.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/wow.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/appear.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/owl.js"></script>
+  <script src="https://api.vesey.vn/templates/wendola2/script.js"></script>
+
+  <style>
+    .couple-block-two .image-box .image.custom::before {
+      content: '';
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 350px;
+      height: 350px;
+      margin-top: -167px;
+      margin-left: -170px;
+      background-image: url(https://i.postimg.cc/HxFnqKYK/2d9da02d378aae6878e88a00fbeb2ebd-removebg-preview-1.png);
+      background-repeat: no-repeat;
+      -webkit-animation: zoom-two 3s infinite linear;
+      animation: zoom-two 3s infinite linear;
+      animation-delay: 0s;
+      background-size: cover;
+      z-index: 999;
+    }
+
+    .qr{
+      display: flex;
+      flex-direction: row;
+      justify-content: center;
+    }
+  </style>
+  <script src="https://api.vesey.vn/js/toast.min.js"></script>
+  <script src="https://api.vesey.vn/js/attendance-form.js"></script>
+  <script src="https://api.vesey.vn/js/attendance-show.js"></script>
+  <script src="https://api.vesey.vn/js/live-countdown.js"></script>
+  <script src="https://api.vesey.vn/js/font-loader.js"></script>
+  <script src="https://api.vesey.vn/js/preloader.js"></script>
+  <style></style>
+  <script defer=""
+    src="https://static.cloudflareinsights.com/beacon.min.js/vcd15cbe7772f49c399c6a5babf22c1241717689176015"
+    integrity="sha512-ZpsOmlRQV6y907TI0dKBHq9Md29nnaEIPlkf84rnaERnq6zvWvPUqr2ft8M1aS28oN72PdrCzSjY4U6VaAw1EQ=="
+    data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;c65170efc50c430eb66096f0ccf45a1a&quot;,&quot;r&quot;:1,&quot;server_timing&quot;:{&quot;name&quot;:{&quot;cfCacheStatus&quot;:true,&quot;cfEdge&quot;:true,&quot;cfExtPri&quot;:true,&quot;cfL4&quot;:true,&quot;cfOrigin&quot;:true,&quot;cfSpeedBrain&quot;:true},&quot;location_startswith&quot;:null}}"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
